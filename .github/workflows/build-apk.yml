@@ -1,0 +1,56 @@
+name: Build THE SYSTEM apk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Run the engine tests first (stop if the rules are broken)
+        run: |
+          pip install pyflakes
+          python -m pyflakes engine.py views.py runner.py droid.py service.py || true
+          for t in tests/t_safe.py tests/t_course.py tests/t_settings.py tests/t_part3.py tests/t_part3b.py tests/t_skill.py tests/t_phys2.py tests/t_nogate.py tests/t_selftest.py tests/t_uselog.py tests/t_alerts.py tests/t_lesson.py tests/t_unlock.py tests/t_ldg.py tests/t_photo.py; do python "$t" > /dev/null || (echo "TEST FAILED $t" && exit 1); done
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y git zip unzip openjdk-17-jdk autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+          pip install --upgrade pip
+          pip install buildozer "cython<3" virtualenv
+      - name: Fix buildozer (it picks a preview build-tools version that does not exist)
+        run: |
+          python - <<'PYEOF'
+          import importlib.util
+          p = importlib.util.find_spec("buildozer.targets.android").origin
+          s = open(p).read()
+          a = "            version = package_name.split(';')[1]\n"
+          assert s.count(a) == 1, "buildozer code changed, fix not applied"
+          s = s.replace(a, a + "            if any(x in version for x in ('rc', 'alpha', 'beta')):\n                continue\n")
+          open(p, "w").write(s)
+          print("patched", p)
+          PYEOF
+      - name: Keep the same signing key between builds (so you can update the app)
+        uses: actions/cache@v4
+        with:
+          path: ~/.android
+          key: debug-keystore-v1
+      - name: Cache buildozer downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.buildozer
+            .buildozer
+          key: buildozer-${{ hashFiles('buildozer.spec') }}
+      - name: Build the apk
+        run: buildozer -v android debug
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TheSystem-apk
+          path: bin/*.apk
