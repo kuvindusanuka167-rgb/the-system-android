@@ -1,0 +1,25 @@
+KEEP THE SYSTEM ALIVE ON THE HUAWEI Y7a (EMUI 10.1.1). Menu names can differ a little; look for the same words.
+Do all of these once after installing. Without them Huawei will kill the app and you will miss alerts.
+
+1. NOTIFICATIONS
+   Settings > Notifications > THE SYSTEM > turn "Allow notifications" ON. Turn on "Lock screen notifications" and "Banners".
+   (Android 10 has no extra permission question for notifications.)
+2. BATTERY: LAUNCH MANAGEMENT  (the most important one)
+   Settings > Battery > App launch > find THE SYSTEM.
+   Turn OFF "Manage automatically". A box opens. Turn ON all three: "Auto-launch", "Secondary launch", "Run in background". Press OK.
+3. BATTERY OPTIMISATION
+   Open THE SYSTEM > Settings tab > "Allow background (battery)" > choose Allow.
+   (Or: Settings > Battery > More battery settings > Battery optimisation > All apps > THE SYSTEM > Don't allow optimisation.)
+4. LOCK THE APP IN RECENT TASKS
+   Open the recent apps screen (the square button). On the THE SYSTEM card, pull the card DOWN (or tap the lock icon) until you see a lock. Do not swipe the card up: that closes the app.
+5. KEEP THE SMALL NOTIFICATION
+   THE SYSTEM shows a small low-priority notification all day. That is what keeps it running. Do not turn that channel off ("System is watching the time").
+6. DO NOT USE "CLEAN UP" APPS
+   Phone Manager > Cleanup / Power-intensive prompt: leave THE SYSTEM allowed. Do not use "One-tap optimise" or "Clear all".
+7. EXACT ALARMS, FOREGROUND SERVICE
+   Android 10 has no switch for these. They are on by default. The app asks nothing more.
+8. AFTER A RESTART OF THE PHONE
+   Open THE SYSTEM once. (I did not add auto-start after a restart; Huawei blocks it unless you allow Auto-launch in step 2.)
+9. If your phone sleeps a lot: Settings > Battery > turn OFF "Power saving mode" and "Ultra power saving" while studying.
+
+PERMISSIONS THE APP USES: internet (for the AI), foreground service, wake lock, battery-optimisation question, notifications.

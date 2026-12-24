@@ -1,0 +1,15 @@
+10-MINUTE CHECKLIST ON YOUR PHONE (write what you saw; send me any line that fails)
+ 1. Open the app. You see the dark chat screen with LV and RANK at the top.                       [ ]
+ 2. Type "status" and press Send. A reply with your level appears.                                [ ]
+ 3. Tap each bottom tab: Today, Skills, Memory, Status, Inbox, Settings. Each opens with text.    [ ]
+ 4. Pull down the notification bar. You see a small low-priority "THE SYSTEM" notification.       [ ]
+ 5. Do PHONE_SETUP.txt steps 1 to 4.                                                              [ ]
+ 6. Settings tab > "Run self test". Wait 1 minute. A message says PASS/FAIL counts.               [ ]
+ 7. Type "system health". One screen of facts appears (saves, backups, quests, MP).               [ ]
+ 8. Settings > "Export backup". The message says where it was saved. Find the zip in Files.        [ ]
+ 9. Settings > "Import backup". The picker opens (or it uses the newest zip). It says restored.   [ ]
+10. Settings > Mode: type "light", press Save settings, then set it back to "normal" and save. Message says saved.     [ ]
+11. Press Home (do not close the app). Wait for the next quest time
+    (or the next check-in question). A notification arrives that says "Open THE SYSTEM". Tap it: the app opens on the Inbox. [ ]
+12. Next morning after 03:30: the messages that waited in quiet hours arrive as notifications.     [ ]
+If steps 4 or 11 fail: PHONE_SETUP.txt step 2 and 3 were not done, or Huawei killed the service. Tell me what you saw.

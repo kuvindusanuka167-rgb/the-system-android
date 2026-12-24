@@ -1,0 +1,14 @@
+WHAT I REMOVED FROM THE LAPTOP VERSION (nothing in the rules changed)
+- The Tkinter window, floating panels, hidden/window mode, orb, flames, panel animation, sound effects and music.
+- The camera hand-sign detector and its model download.
+- The wake word and the microphone listening (Vosk and Google), and the laptop voice setup.
+- The phone web server, its PIN, the certificate and the 5-wrong-tries lock (the phone IS the System now).
+- Photo marking from a folder (the "mark" command says it is not in the phone app).
+- The self-test lines 9.3 (microphone) and 9.4 (phone link) now say REMOVED. 9.1/9.2 (spoken commands as text) still run.
+- "Quit", minimize, UI-mode and music commands answer "not in the phone app".
+- The exe/Windows start-up code, the single-copy lock and the laptop tray.
+KEPT: Engine, all rules, COMMANDS table, packs loader, safe state load/save/restore, 7 daily + 4 weekly backups, secrets.json,
+crash.log, gate pause, Gemini calls, "run self test", "system health", the 7-day use log, skill up/skill down.
+ADDED (needed only for the phone): cross-process file lock, reload-before-write, backup zip export/import, add-pack, notification posting.
+
+Removed on 19 Dec: the Learn quest (and the second Learn block on no-school days). You asked for it.

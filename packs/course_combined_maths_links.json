@@ -1,0 +1,560 @@
+{
+ "pack": "course",
+ "source": "e-thaksalawa Combined Mathematics 12/13 (unit titles and links only; no notes written by me)",
+ "courses": [
+  {
+   "id": "cm-u01",
+   "subject": "Pure Maths",
+   "number": 1,
+   "title": "Combined Maths unit 1: Analysis of the real number system",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 1: Analysis of the real number system (1.1 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/33926/mod_resource/content/1/Sal_Commath_1.1_Pradeep.pdf"
+    },
+    {
+     "n": 2,
+     "title": "Unit 1: Analysis of the real number system (1.2 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/33928/mod_resource/content/1/CombinedMaths_1.2_chinthani.pdf"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u02",
+   "subject": "Pure Maths",
+   "number": 2,
+   "title": "Combined Maths unit 2: Analysis of single-variable functions",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 2: Analysis of single-variable functions (2.1 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://www.e-thaksalawa.moe.gov.lk/moodle/pluginfile.php/77861/mod_resource/content/1/SAL_Maths_2.1_sanwari_gihasha.pdf"
+    },
+    {
+     "n": 2,
+     "title": "Unit 2: Analysis of single-variable functions (course page: open unit 2)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u03",
+   "subject": "Pure Maths",
+   "number": 3,
+   "title": "Combined Maths unit 3: Analysis of quadratic functions",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 3: Analysis of quadratic functions",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u04",
+   "subject": "Pure Maths",
+   "number": 4,
+   "title": "Combined Maths unit 4: Handling polynomial functions",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 4: Handling polynomial functions",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u05",
+   "subject": "Pure Maths",
+   "number": 5,
+   "title": "Combined Maths unit 5: Resolving rational functions into partial fractions",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 5: Resolving rational functions into partial fractions (5.1 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/pluginfile.php/33952/mod_resource/content/1/sal_com.maths_5.1_Sandamini.pdf"
+    },
+    {
+     "n": 2,
+     "title": "Unit 5: Resolving rational functions into partial fractions (course page: open unit 5)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u06",
+   "subject": "Pure Maths",
+   "number": 6,
+   "title": "Combined Maths unit 6: Handling index and logarithm laws",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 6: Handling index and logarithm laws",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u07",
+   "subject": "Pure Maths",
+   "number": 7,
+   "title": "Combined Maths unit 7: Real numbers and solving inequalities",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 7: Real numbers and solving inequalities (7.2 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://www.e-thaksalawa.moe.gov.lk/moodle/pluginfile.php/77865/mod_resource/content/1/CombinedMaths%207.2.pdf"
+    },
+    {
+     "n": 2,
+     "title": "Unit 7: Real numbers and solving inequalities (course page: open unit 7)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u08",
+   "subject": "Pure Maths",
+   "number": 8,
+   "title": "Combined Maths unit 8: Angle measurement and related relationships",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 8: Angle measurement and related relationships (8.1 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://www.e-thaksalawa.moe.gov.lk/moodle/pluginfile.php/44604/mod_resource/content/1/SAL_CM_Unit8_8.1_notes.pdf"
+    },
+    {
+     "n": 2,
+     "title": "Unit 8: Angle measurement and related relationships (8.2 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://www.e-thaksalawa.moe.gov.lk/moodle/pluginfile.php/44600/mod_resource/content/1/SAL_CM_Unit8_2_notes.pdf"
+    },
+    {
+     "n": 3,
+     "title": "Unit 8: Angle measurement and related relationships (course page: open unit 8)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u09",
+   "subject": "Pure Maths",
+   "number": 9,
+   "title": "Combined Maths unit 9: Trigonometric functions (circular functions)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 9: Trigonometric functions (circular functions)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u10",
+   "subject": "Pure Maths",
+   "number": 10,
+   "title": "Combined Maths unit 10: Handling trigonometric identities",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 10: Handling trigonometric identities",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u11",
+   "subject": "Pure Maths",
+   "number": 11,
+   "title": "Combined Maths unit 11: Applying the sine and cosine rules",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 11: Applying the sine and cosine rules (11.2.1 Notes)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://www.e-thaksalawa.moe.gov.lk/moodle/pluginfile.php/77843/mod_resource/content/1/sal_c.maths_11.2.1_anuradha.pdf"
+    },
+    {
+     "n": 2,
+     "title": "Unit 11: Applying the sine and cosine rules (course page: open unit 11)",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u12",
+   "subject": "Pure Maths",
+   "number": 12,
+   "title": "Combined Maths unit 12: Inverse trigonometric functions and related problems",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 12: Inverse trigonometric functions and related problems",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u13",
+   "subject": "Pure Maths",
+   "number": 13,
+   "title": "Combined Maths unit 13: Describing the limit of a function",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 13: Describing the limit of a function",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u14",
+   "subject": "Pure Maths",
+   "number": 14,
+   "title": "Combined Maths unit 14: Differentiation using suitable methods",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 14: Differentiation using suitable methods",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u15",
+   "subject": "Pure Maths",
+   "number": 15,
+   "title": "Combined Maths unit 15: Analysing function behaviour using derivatives",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 15: Analysing function behaviour using derivatives",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u16",
+   "subject": "Pure Maths",
+   "number": 16,
+   "title": "Combined Maths unit 16: Definite and indefinite integration",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 16: Definite and indefinite integration",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u17",
+   "subject": "Pure Maths",
+   "number": 17,
+   "title": "Combined Maths unit 17: Cartesian axes and geometric results",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 17: Cartesian axes and geometric results",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u18",
+   "subject": "Pure Maths",
+   "number": 18,
+   "title": "Combined Maths unit 18: Describing straight lines using Cartesian coordinates",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 18: Describing straight lines using Cartesian coordinates",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u19",
+   "subject": "Pure Maths",
+   "number": 19,
+   "title": "Combined Maths unit 19: Mathematical induction for positive integer results",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 19: Mathematical induction for positive integer results",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u20",
+   "subject": "Pure Maths",
+   "number": 20,
+   "title": "Combined Maths unit 20: Finding sums of finite series",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 20: Finding sums of finite series",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u21",
+   "subject": "Pure Maths",
+   "number": 21,
+   "title": "Combined Maths unit 21: Investigating infinite series",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 21: Investigating infinite series",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u22",
+   "subject": "Pure Maths",
+   "number": 22,
+   "title": "Combined Maths unit 22: Binomial expansion for positive integer indices",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 22: Binomial expansion for positive integer indices",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u23",
+   "subject": "Pure Maths",
+   "number": 23,
+   "title": "Combined Maths unit 23: The complex number system",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 23: The complex number system",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u24",
+   "subject": "Pure Maths",
+   "number": 24,
+   "title": "Combined Maths unit 24: Permutations and combinations as models",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 24: Permutations and combinations as models",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u25",
+   "subject": "Pure Maths",
+   "number": 25,
+   "title": "Combined Maths unit 25: Handling matrices",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 25: Handling matrices",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u26",
+   "subject": "Pure Maths",
+   "number": 26,
+   "title": "Combined Maths unit 26: Cartesian equation of a circle",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 26: Cartesian equation of a circle",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u27",
+   "subject": "Pure Maths",
+   "number": 27,
+   "title": "Combined Maths unit 27: Geometric properties of a circle",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 27: Geometric properties of a circle",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u28",
+   "subject": "Applied Maths",
+   "number": 1,
+   "title": "Combined Maths unit 28: Handling vectors",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 28: Handling vectors",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u29",
+   "subject": "Applied Maths",
+   "number": 2,
+   "title": "Combined Maths unit 29: Coplanar force systems",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 29: Coplanar force systems",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u30",
+   "subject": "Applied Maths",
+   "number": 3,
+   "title": "Combined Maths unit 30: Newtonian model of plane motion",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 30: Newtonian model of plane motion",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u31",
+   "subject": "Applied Maths",
+   "number": 4,
+   "title": "Combined Maths unit 31: Mathematical models for random events",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 31: Mathematical models for random events",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  },
+  {
+   "id": "cm-u32",
+   "subject": "Applied Maths",
+   "number": 5,
+   "title": "Combined Maths unit 32: Statistical tools for decision-making",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Unit 32: Statistical tools for decision-making",
+     "notes": "Open the link and learn this part from the e-thaksalawa lesson. Write your own short notes.",
+     "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=513"
+    }
+   ],
+   "gates": []
+  }
+ ]
+}

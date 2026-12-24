@@ -1,0 +1,390 @@
+{
+ "pack": "course",
+ "courses": [
+  {
+   "id": "physics-measurement",
+   "subject": "Physics",
+   "number": 1,
+   "title": "Measurement",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Scientific Method, Physical Quantities, and SI Units",
+     "notes": "Physics relies on the scientific method: observation, hypothesis, controlled experiment, theory or law, and prediction. Physical quantities are measurable properties. The 7 SI base units are meter (m), kilogram (kg), second (s), kelvin (K), ampere (A), mole (mol), and candela (cd), plus supplementary plane angle (rad) and solid angle (sr). Key derived units include Newton (N = kg m s^-2), Pascal (Pa = N m^-2 = kg m^-1 s^-2), Joule (J = N m = kg m^2 s^-2), Watt (W = J s^-1 = kg m^2 s^-3), Hertz (Hz = s^-1), Coulomb (C = A s), Volt (V = J C^-1), Ohm (V A^-1), Farad (C V^-1), Tesla (Wb m^-2 = kg s^-2 A^-1), and Lumen (cd sr)."
+    },
+    {
+     "n": 2,
+     "title": "Dimensional Analysis",
+     "notes": "Dimensions express quantities using fundamental mass (M), length (L), and time (T): area L^2, volume L^3, density M L^-3, velocity L T^-1, acceleration L T^-2, force M L T^-2. Refractive index, friction coefficient, and angles are dimensionless. Dimensions check equation validity and derive relations. Example 1 (Pendulum period T): set T = k m^x l^y g^z, giving T = M^x L^(y+z) T^(-2z). Equating powers: x = 0, -2z = 1 so z = -1/2, y + z = 0 so y = 1/2, yielding T = k sqrt(l/g). Example 2 (Circular tension F): set F = k m^x v^y r^z, giving M L T^-2 = M^x L^(y+z) T^(-y). Equating powers: x = 1, y = 2, z = -1, giving F = k m v^2 / r."
+    },
+    {
+     "n": 3,
+     "title": "Measuring Instruments, Errors, and Precision",
+     "notes": "Systematic errors stem from faulty calibration or zero error; random errors are reduced by averaging readings. Fractional error = absolute error / measured value; percentage error at most 1% gives acceptable precision (meter ruler of least count 1 mm works for at least 100 mm). Vernier caliper least count (LC) = 1 mm - 0.9 mm = 0.1 mm. Example 1: main scale 1.2 cm + 4th vernier mark = 1.2 cm + 0.04 cm = 1.24 cm. Zero error: +0.3 mm (3rd mark aligns) is subtracted; -0.3 mm (left shift) is added. Traveling microscope (0.5 mm main, 50 vernier = 49 main) has LC = 0.01 mm. Extended vernier (20 vernier = 39 mm) has LC = 0.05 mm. Circular vernier example: 172 deg 30 min + 14 min = 172 deg 44 min."
+    },
+    {
+     "n": 4,
+     "title": "Micrometer, Spherometer, Balances, and Vectors",
+     "notes": "Micrometer screw gauge (pitch 0.5 mm, 50 circular divisions) has LC = 0.01 mm; zero error examples: +0.02 mm (subtracted) and -0.04 mm (added). Spherometer (LC = 0.01 mm, leg spacing a, central shift h) gives curvature radius R = a^2/(6h) + h/2. Watches read to 1 s, electronic stopwatches to 0.1 s, triple beam balance to 0.1 g, electronic balance to 1 mg. Scalars have magnitude only (mass, distance, speed, work, energy, power, pressure). Vectors have magnitude and direction (displacement, velocity, acceleration, force, weight, momentum, impulse, torque, field intensity). Add vectors via triangle or parallelogram laws; resolve vector R at angle theta into horizontal R cos(theta) and vertical R sin(theta)."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=8051"
+  },
+  {
+   "id": "physics-mechanics",
+   "subject": "Physics",
+   "number": 2,
+   "title": "Mechanics",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Kinematics, Relative Velocity, and Motion Graphs",
+     "notes": "Velocity is rate of displacement change (m s^-1). Relative velocity: v_AB = v_AE - v_BE = v_AE + v_EB. Examples: boat at 60 km/h up and wind 40 km/h down gives wind relative to boat 100 km/h down; motorcycle 100 km/h vs police 110 km/h same way gives -10 km/h; car 85 km/h passing 150 m train at 70 km/h takes t = 0.15/15 h = 36 s. In displacement-time graphs, gradient = velocity. In velocity-time graphs, gradient = acceleration and area = displacement. Example: ball thrown up at 40 m s^-1 rebounds at 20 m s^-1; time to first hit = 2*(40/10) = 8 s, max height = 0.5*4*40 = 80 m."
+    },
+    {
+     "n": 2,
+     "title": "Equations of Motion, Gravity, and Projectiles",
+     "notes": "Constant-acceleration equations: v = u + at, s = ((u+v)/2)t, s = ut + 0.5 a t^2, v^2 = u^2 + 2as. Bus example: rest to 20 m s^-1 in 10 s (a=2, s=100 m), steady 10 s (200 m), stop in 5 s (a=-4, s=50 m) gives 350 m total, average velocity 14 m s^-1. Tennis ball hitting ground at 25 m s^-1 and rebounding at 16 m s^-1: drop height 31.25 m, rebound height 12.8 m, air time 3.2 s. Smooth 30 deg incline: a = g sin(30) = 5 m s^-2; 5 to 10 m s^-1 takes 1 s over 7.5 m, next 1 s covers 12.5 m. Projectile components: u cos(theta) horizontal (a=0), u sin(theta) vertical (a=-g); discus at 15 m s^-1, 30 deg, t = 1.7 s gives h = 1.7 m, range 22.5 m."
+    },
+    {
+     "n": 3,
+     "title": "Coplanar Forces, Moments, and Center of Gravity",
+     "notes": "Parallelogram law: R = sqrt(P^2 + Q^2 + 2PQ cos(theta)), angle alpha = arctan((Q sin(theta))/(P + Q cos(theta))). Example: 5 N and 12 N at 60 deg give R = sqrt(229) = 15.13 N at 43 deg 22 min. Resolution method: R = sqrt(X^2 + Y^2); 5 N, 4 N at 60 deg, 6 N at 120 deg give X=4 N, Y=5 sqrt(3) N, R = 9.54 N. Moment tau = F d; couple = F d; pulley r=0.1 m with 20 N and 10 N gives net 1 N m. Center of gravity (CG): rod midpoint, triangle centroid (2:1), hollow cone 2h/3 from apex, solid cone 3h/4 from apex. Composite 20x16 cm rectangle plus 16x6 cm triangle shifts CG by x = 36/23 = 1.57 cm."
+    },
+    {
+     "n": 4,
+     "title": "Newton's Laws, Momentum, and Friction",
+     "notes": "Newton's 1st law defines inertia; 2nd law gives F = ma (p = mv); 3rd law states equal opposite interaction forces. Impulse I = F t = mv - mu (N s). Momentum conservation: m1 u1 + m2 u2 = m1 v1 + m2 v2. Examples: 20 kg at 3 m s^-2 needs 60 N; 1500 kg braking from 22 m s^-1 in 11 s needs -3000 N; 6 kg and 4 kg blocks pushed by 10 N accelerate at 1 m s^-2 with 4 N contact force; 6 kg and 4 kg over smooth pulley give a = 2 m s^-2 and tension T = 48 N. Limiting static friction F = mu R, kinetic friction F_d = mu_d R (mu_d less than mu); 300 N weight with mu = 0.3 needs 90 N to start, 87 N to glide gives mu_d = 0.29."
+    },
+    {
+     "n": 5,
+     "title": "Equilibrium of Forces",
+     "notes": "Two forces in equilibrium are collinear, equal, and opposite. Three non-parallel coplanar forces in equilibrium must be concurrent and form a closed triangle of forces. General coplanar equilibrium requires net resolved components X = 0, Y = 0, and net moment about any point = 0. Equilibrium states: stable (returns after small displacement), unstable (moves further away), neutral (stays at new position). Worked example: 0.5 kg mass (5 N weight) pulled by horizontal force F until string makes 60 deg to horizontal gives F = 5 / tan(60) = 5 sqrt(3)/3 N. If maximum string tension is 15 N, force triangle 5^2 + F^2 = 15^2 gives max F = sqrt(200) = 10 sqrt(2) = 14.14 N."
+    },
+    {
+     "n": 6,
+     "title": "Work, Energy, Power, and Circular Motion",
+     "notes": "Work W = F s cos(theta) (J). Kinetic energy E_k = 0.5 m v^2; gravitational PE = mgh; elastic PE = 0.5 k x^2 (area under F-x graph). Power P = W/t = F v; efficiency = (useful power output / total input) * 100%. Mechanical energy conservation: E_k + E_p = constant; mango falling 3.2 m reaches v = sqrt(2*10*3.2) = 8 m s^-1. Circular motion: theta = s/r (rad), omega = Delta theta / Delta t = 2 pi f, alpha = Delta omega / Delta t, T = 2 pi / omega, v = r omega, tangential a_t = r alpha, centripetal a_c = v^2/r = r omega^2 = v omega, resultant a_R = sqrt(a_t^2 + a_c^2). Fan example: 10 rev/s (20 pi rad/s) stopping in 10 s has deceleration 2 pi rad s^-2."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=8052"
+  },
+  {
+   "id": "physics-oscillations-waves",
+   "subject": "Physics",
+   "number": 3,
+   "title": "Oscillations and Waves",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Simple Harmonic Motion and Oscillatory Systems",
+     "notes": "In SHM, acceleration directs toward equilibrium and is proportional to displacement: a = -omega^2 y, T = 2 pi / omega, omega = 2 pi f. Displacement y = A sin(omega t) or A sin(omega t - phi); velocity v = +/- omega sqrt(A^2 - y^2) (max at y=0). Simple pendulum (theta below 10 deg): a = -(g/l) x, T = 2 pi sqrt(l/g). Spring-mass (F = -kx): T = 2 pi sqrt(m/k), or T = 2 pi sqrt((m+m_s)/k) with spring mass, or T = 2 pi sqrt(2m/k) for two identical series springs. U-tube column of total length 2h: T = 2 pi sqrt(h/g). Energies: U = 0.5 k x^2, K = 0.5 m v^2, total E = 0.5 k A^2 = constant. Covers damped, critically damped, free, forced, and resonant vibrations."
+    },
+    {
+     "n": 2,
+     "title": "Progressive Waves and Wave Properties",
+     "notes": "Waves transfer energy without net matter transport. Mechanical waves need a medium; EM waves travel in vacuum. Transverse particle motion is perpendicular to propagation; longitudinal is parallel. Progressive wave: y = A sin((2 pi / lambda)(x - vt)), v = f lambda. Example: 200 kHz radio wave with lambda = 1500 m gives v = 3 x 10^8 m s^-1. Ripple tank demonstrates reflection (speed and lambda unchanged), refraction (frequency constant, lambda_1/lambda_2 = v_1/v_2 = sin(i)/sin(r) = n), diffraction (strongest when gap matches lambda), and superposition/interference. Standing waves form from identical opposing waves (node-to-node = lambda/2). Beats frequency f_b = |f_1 - f_2|. Polarization occurs only in transverse waves."
+    },
+    {
+     "n": 3,
+     "title": "Stretched Strings, Seismic Waves, and Tsunamis",
+     "notes": "Transverse wave speed on a string: v = sqrt(T/m) (T = tension, m = linear density). String frequency f_n = (n/(2l)) sqrt(T/m) = n f_0, where fundamental f_0 = (1/(2l)) sqrt(T/m); sonometer uses T = Mg. Longitudinal speed in bulk medium: v = sqrt(E/rho), e.g., in solid iron v = sqrt(Y/rho) = sqrt(197 x 10^9 / 7850) = 5009.5 m s^-1. Seismic body waves: longitudinal P-waves (travel in solids, liquids, gases) and transverse S-waves (solids only); surface waves: Rayleigh and Love. Earthquake energy uses Richter scale. Tsunami speed v = sqrt(h g), wavelength lambda = sqrt(h g)/f, and coastal amplitude scaling a_d/a_s = (h_s/h_d)^(1/4)."
+    },
+    {
+     "n": 4,
+     "title": "Sound in Gases and Resonance Air Columns",
+     "notes": "Laplace corrected Newton's isothermal formula to adiabatic sound speed: v = sqrt(gamma p / rho) = sqrt(gamma R T / M), where gamma = C_p / C_v and v_1/v_2 = sqrt(T_1/T_2). Closed pipe (node at closed end, odd harmonics only): l + e = lambda_1/4, 3 lambda_2/4, 5 lambda_3/4. Open pipe (all harmonics): l + 2e = lambda_1/2, lambda_2, 3 lambda_3/2. Worked Ex 1: f = 256 Hz, lambda = 1.36 m at 30 deg C gives v_30 = 348 m s^-1; v_0 = 348 sqrt(273/303) = 330 m s^-1; with p = 10^5 Pa, rho = 1.293 kg m^-3, gamma = 330^2 * 1.293 / 10^5 = 1.40. Worked Ex 2: closed pipe l_1 = 25.3 cm (320 Hz), l_2 = 16.5 cm (480 Hz) yields v = 337.9 m s^-1, e = 1.1 cm."
+    },
+    {
+     "n": 5,
+     "title": "Doppler Effect, Nature of Sound, and EM Waves",
+     "notes": "Doppler observed frequency: f = ((v +/- u_o)/(v +/- u_s)) f_0 (approaching raises f, receding lowers f). Light shows red/blue shifts; supersonic speed (u above v) forms Mach cone shock waves. Example: engine A stationary, B receding at 3 m s^-1 (f_0 = 1000 Hz, v = 340 m s^-1) gives f_1 = 991.3 Hz (beats 8.7 Hz at A), f_2 = 991.2 Hz (beats 8.8 Hz at B); if A follows at 1 m s^-1, f_3 = 994.2 Hz (5.8 Hz beats). Sound loudness depends on intensity I (I prop A^2, I prop 1/d^2), pitch on f, quality on overtones. Intensity level beta = 10 log10(I/I_0), I_0 = 10^-12 W m^-2; 4 drills at 80 dB add 6.02 dB = 86.02 dB. EM waves have c = E_0/B_0 = 1/sqrt(mu_0 epsilon_0); covers EM spectrum and LASERs."
+    },
+    {
+     "n": 6,
+     "title": "Geometric Optics: Refraction, Prisms, and Thin Lenses",
+     "notes": "Snell's law: sin(i)/sin(r) = n; a_n_b = v_a/v_b = lambda_a/lambda_b = real depth / apparent depth; shift d = t(1 - 1/n). Ex 1: 6 cm glass (n=3/2) + 8 cm water (n=4/3) shifts 2 + 2 = 4 cm. Critical angle: a_n_b = 1/sin(c); Ex 2: r=3.2 cm, t=4.0 cm gives tan(c)=0.8, n = 1/sin(38 deg 40 min) = 1.60. Prism: r1 + r2 = A, d = i1 + i2 - A; at minimum deviation D, n = sin((A+D)/2)/sin(A/2); Ex: A=60 deg, n=1.50 gives D = 37 deg 10 min. Thin lens: 1/v - 1/u = 1/f (Cartesian signs), magnification m = |v/u|. Ex: real m=4 at u=10 cm (v=40 cm) gives |f| = 8 cm; virtual m=4 gives u = 6 cm."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=8053"
+  },
+  {
+   "id": "physics-thermal-physics",
+   "subject": "Physics",
+   "number": 4,
+   "title": "Thermal Physics",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Temperature Scales and Thermometers",
+     "notes": "Heat flows from higher to lower temperature until dynamic thermal equilibrium. Zeroth Law: if A and B each match C in thermal equilibrium, A and B match each other. Celsius scale uses 0 deg C and 100 deg C: theta = ((X_theta - X_L)/(X_H - X_L)) * 100. Example 1: X=5.0 at 0 deg C, 20.0 at 100 deg C, X=11.0 gives theta = ((11-5)/(20-5))*100 = 40 deg C (313.15 K via T = theta + 273.15). Thermodynamic scale uses water triple point (273.16 K): T = (X_T / X_tr) * 273.16; Ex 2: X_tr = 68.29 at 300 K gives X_T = 75. Ex 3: 15 cm of 25 cm mercury column = 60 deg C. Covers gas, platinum resistance, thermocouple, and NTC/PTC thermistors."
+    },
+    {
+     "n": 2,
+     "title": "Thermal Expansion of Solids and Liquids",
+     "notes": "Solid expansion: linear Delta l = alpha l_1 Delta theta, area Delta A = beta A_1 Delta theta (beta = 2 alpha), volume Delta V = gamma V_1 Delta theta (gamma = 3 alpha). Example 1: sphere r=4 cm heated 100 deg C (alpha=0.0001 K^-1) gives new r = 4.04 cm, A = 205 cm^2, V = 275 cm^3. Example 2: 0.1 m plate with 0.02 m cutout heated 150 deg C (alpha=0.00002 K^-1) expands both dimensions to 0.1003 m and 0.02006 m. Liquids: gamma_real = gamma_apparent + 3 alpha_vessel. Ex 3: V=0.0005 m^3 heated 70 deg C (gamma_real=0.001, alpha_vessel=0.0001) gives real Delta V = 3.5 x 10^-5 m^3 and gamma_apparent = 0.0007 K^-1. Density varies as rho_2 = rho_1/(1 + gamma theta). Water contracts 0 to 4 deg C, peaking in density at 4 deg C."
+    },
+    {
+     "n": 3,
+     "title": "Gas Laws and Ideal Gas Equation",
+     "notes": "Boyle's law: p1 V1 = p2 V2; Ex 1: 25% pressure drop increases volume by 33.33%; Ex 2 (faulty barometer): (h-750)*250 = (h-746)*200 gives h = 766 mm Hg. Charles's law: V1/T1 = V2/T2; Ex 3: 1000 cm^3 at 400 K becomes 1250 cm^3 at 500 K. Pressure law: p1/T1 = p2/T2; Ex 4: 80 mm Hg at 300 K becomes 99.5 mm Hg at 373 K. Combined law: p1V1/T1 = p2V2/T2; Ex 5: 42 kPa. Ideal gas: pV = nRT = (m/M)RT (R = 8.31 J mol^-1 K^-1), p = rho R T / M. Ex 6 (expelling 1/5 moles from 304 K): T2 = 380 K. Ex 7 (valve release): 19 kg - 18.67 kg = 0.33 kg. Dalton's law: p_total = sum of partial pressures."
+    },
+    {
+     "n": 4,
+     "title": "Kinetic Theory of Gases",
+     "notes": "Assumes perfectly elastic spherical molecules of negligible volume and no intermolecular forces except instantaneous wall collisions. Pressure pV = (1/3) N m c_rms^2 = (1/3) rho V c_rms^2, so root-mean-square speed c_rms = sqrt(3p/rho) = sqrt(3RT/M). Mean molecular kinetic energy (1/2) m c_rms^2 = (3/2) k T = (3/2)(R/N_A)T (k = 1.38 x 10^-23 J K^-1); total KE of n moles = (3/2) n R T. Example 1: H2 at 10^5 Pa, rho = 0.09 kg m^-3 gives c_rms = 1.8 x 10^3 m s^-1. Example 2: 0.04 m^3 He at 300 K, 2 x 10^5 Pa gives 3.2 mol (12.8 g), rho = 0.32 kg m^-3, c_rms = 1369 m s^-1; at 432 K, c_rms = 1.2 * 1369 = 1643 m s^-1; H2 at 432 K has sqrt(4/2) * 1643 = 2324 m s^-1."
+    },
+    {
+     "n": 5,
+     "title": "Calorimetry and Phase Changes",
+     "notes": "Heat capacity C = mc; heat Q = C theta = m c theta. Calorimetry: heat lost = heat gained. For gases, C_p exceeds C_v because constant-pressure heating does expansion work; gamma = 1.67 (monatomic), 1.40 (diatomic), 1.33 (polyatomic). Newton's law of cooling (Delta theta up to 30 deg C natural convection): dQ/dt = k A (theta - theta_R). Mixtures Ex: 50 g iron (c=120) at 100 deg C into 100 g water (c=4200) + 420 J K^-1 vessel at 20 deg C gives 20.57 deg C. Phase changes occur at constant temperature: Q = m l (fusion) or Q = m L (vaporization); heating curve slope gives mc and flat steps give latent heat. Ex: 100 g ice at 0 deg C to steam at 100 deg C takes 29.96 x 10^4 J; 40 g ice in 100 g water + 320 J/K vessel at 20 deg C settles at 1.5 deg C."
+    },
+    {
+     "n": 6,
+     "title": "Vapors, Humidity, and Dew Point",
+     "notes": "Evaporation happens at the surface at any temperature; boiling happens throughout the liquid at the boiling point. Saturated vapor is in dynamic equilibrium with its liquid; its pressure p_0 = H_0 + h rho g depends only on temperature (not volume) and does not obey ideal gas laws. Absolute humidity AH = m/V (kg m^-3 or g m^-3). Relative humidity RH = (m/m_0)*100% = (rho/rho_0)*100% = (p/p_0)*100%. Dew point is the temperature at which current air becomes saturated upon cooling. Ex 1: 500 m^3 hall dropping from 20 to 16 g m^-3 removes 10 - 8 = 2 kg water. Ex 2: 400 g vapor + 120 g to saturate gives RH = 400/520 = 76.9%. Ex 3: 12/20 = 60% at 27 deg C; at 40 deg C, p40 = 12*(313/300) = 12.52 cm Hg, so RH = 12.52/24 = 52.2%."
+    },
+    {
+     "n": 7,
+     "title": "Thermodynamics and Heat Transfer",
+     "notes": "First Law: Delta Q = Delta U + Delta W. Isobaric: Delta W = p Delta V. Isochoric (Delta V=0): Delta Q = Delta U. Isothermal (Delta T=0): Delta U = 0, Delta Q = Delta W. Adiabatic (Delta Q=0): Delta U = -Delta W. Cyclic (Delta U=0): net work = p-V loop area (+ clockwise, - counter-clockwise). Steady-state conduction along lagged bar: Delta Q / Delta t = K A (theta_1 - theta_2)/l. Ex 1 (15 cm Cu K=390 joined to 10 cm Al K=210, ends 100 and 0 deg C): 390(100-theta)/15 = 210 theta/10 gives junction theta = 55.3 deg C. Ex 2 (250 cm^2, 2 mm wall, 95 to 0 deg C, K=0.84): melts 178.1 g ice per min. Ex 3 (2 cm wall K vs 4 cm insulation K/9, 105 to 10 deg C): interface theta = 100 deg C. Also covers convection and radiation."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=8054"
+  },
+  {
+   "id": "physics-gravitational-field",
+   "subject": "Physics",
+   "number": 5,
+   "title": "Gravitational Field",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Universal Gravitation, Field Intensity, and Potential",
+     "notes": "Newton's law: F = G M m / r^2 (G = 6.67 x 10^-11 N m^2 kg^-2). Field intensity g = F/m = G M / r^2 (N kg^-1) for point or external spherical mass; at surface g = G M / R^2. Gravitational potential V = -G M / r (scalar, J kg^-1); potential energy E = m V = -G M m / r (reduces to E = mgh for h much smaller than R). Worked example: AB = 8 cm with 200 g at A, 500 g at B, midpoint O, and 400 g at C on perpendicular bisector OC = 4 cm. Horizontal g_1 = G(0.5 - 0.2)/(0.04^2) = (3/16) x 10^3 G; vertical g_2 = G(0.4)/(0.04^2) = (4/16) x 10^3 G; resultant g = sqrt(g_1^2 + g_2^2) = 3.125 x 10^2 G. Scalar potential V = -(G*0.1/0.04)*(2+5+4) = -27.5 G J kg^-1."
+    },
+    {
+     "n": 2,
+     "title": "Earth's Field, Satellites, and Escape Velocity",
+     "notes": "Satellite orbital speed v = sqrt(GM/r) and period T = 2 pi r / v = 2 pi sqrt(r^3 / (GM)). Close to Earth (r approx R = 6.4 x 10^6 m, g = 10 m s^-2): v = sqrt(gR) = 8 x 10^3 m s^-1 and T = 2 pi sqrt(R/g) = 5028 s (about 1 h 24 min). Satellite energies: PE = -GMm/r, KE = 0.5 GMm/r, total E = -0.5 GMm/r. Geostationary satellite orbits in equatorial plane matching Earth's spin (T = 86400 s): r = 42400 km, altitude = 42400 - 6400 = 36000 km. Escape velocity overcomes gravity to infinity: v = sqrt(2GM/R) = sqrt(2gR); with g = 9.8 m s^-2 and R = 6.4 x 10^6 m, v = 11.2 km s^-1."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9401"
+  },
+  {
+   "id": "physics-electrostatic-field",
+   "subject": "Physics",
+   "number": 6,
+   "title": "Electrostatic Field",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Coulomb's Law, Electric Field Intensity, and Gauss's Theorem",
+     "notes": "Coulomb's law: F = (1/(4 pi epsilon)) Q1 Q2 / r^2, with 1/(4 pi epsilon_0) = 9 x 10^9 N m^2 C^-2 and epsilon_r = epsilon/epsilon_0. Equilibrium Ex: +4 mu C and -16 mu C 6 cm apart, Q at d outside +4 mu C: 4/d^2 = 16/(6+d)^2 gives d = 6 cm. Field intensity E = F/q = (1/(4 pi epsilon)) Q/r^2 (N C^-1 or V m^-1). Square Ex (side 2 cm, corners +q, -2q, +9q, +4q, q = 200 mu C): center components 8q and 6q give resultant E = (1/(4 pi epsilon_0)) (20 q / a^2) = 9 x 10^10 N C^-1. Gauss's theorem: flux phi = E A = Q/epsilon. Applications: conducting sphere outside E = Q/(4 pi epsilon r^2), inside E = 0; plane sheet E = sigma/epsilon; long wire E = lambda/(2 pi epsilon r)."
+    },
+    {
+     "n": 2,
+     "title": "Electrostatic Potential and Potential Energy",
+     "notes": "Electric potential V = (1/(4 pi epsilon)) Q/r (Volt = J C^-1); constant inside and on surface of a charged conducting sphere (V = Q/(4 pi epsilon R)). Potential energy of charge q is W = V q; for two charges, W = (1/(4 pi epsilon)) q1 q2 / r; 1 eV = 1.60 x 10^-19 J. Field-potential relation: E = -dV/dx (uniform field E = V/x). Equipotential surfaces require zero work along them. Square Ex (a = 10 cm, q = 1.0 mu C, corners +q, -2q, +4q, +6q): r = 0.1/sqrt(2), V_O = 9 x 10^9 * (9q/r) = 11.5 x 10^5 V. Triangle Ex (sides 4, 2, 3 cm; charges +q, +2q, -3q; q = 2 mu C): W = 9 x 10^9 * (2 x 10^-6)^2 * 10^2 * (2/4 - 6/2 - 3/3) = -1.26 J."
+    },
+    {
+     "n": 3,
+     "title": "Capacitors, Combinations, and Stored Energy",
+     "notes": "Capacitance C = Q/V (Farad). Parallel plate C = epsilon_r epsilon_0 A / d; isolated sphere C = 4 pi epsilon_0 r. Series: 1/C = 1/C1 + 1/C2 + 1/C3; parallel: C = C1 + C2 + C3. Network reduction Ex: three 3 mu F in series (1 mu F) in parallel with 1 mu F (2 mu F), then series reduction yields 1 mu F total. Stored energy W = 0.5 Q V = 0.5 C V^2 = 0.5 Q^2 / C. Connected spheres Ex: r1=5 cm (70 mu C) and r2=10 cm (20 mu C) joined by wire share 90 mu C in ratio C1/C2 = r1/r2 = 1/2, giving final charges 30 mu C and 60 mu C and energy loss 216 J. Sharp points concentrate charge density causing corona discharge."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9402"
+  },
+  {
+   "id": "physics-magnetic-field",
+   "subject": "Physics",
+   "number": 7,
+   "title": "Magnetic Field",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Magnetic Force on Conductors, Moving Charges, and Hall Effect",
+     "notes": "Force on a current-carrying conductor in magnetic flux density B (Tesla = N A^-1 m^-1): F = B I l sin(theta), direction by Fleming's left-hand rule. Force on a moving charge q: F = B q v sin(theta). Hall effect creates transverse electric field balancing magnetic force across a conductor or semiconductor, yielding Hall voltage V_H = B v d = B I / (n e t), used to identify carrier signs and measure B via Hall probe. Worked example (electromagnetic blood flowmeter): equate magnetic and electric forces B q u = q E, substitute E = V_H / d, giving blood flow velocity u = V_H / (d B)."
+    },
+    {
+     "n": 2,
+     "title": "Biot-Savart Law and Force Between Parallel Wires",
+     "notes": "Biot-Savart law: delta B = (mu_0/(4 pi)) (I delta l sin(theta)) / r^2, with mu_0/(4 pi) = 10^-7 H m^-1 and direction via Maxwell's right-hand screw rule. Key fields: long straight wire B = mu_0 I / (2 pi r); center of N-turn circular coil B = mu_0 N I / (2r); solenoid axis B = mu_0 n I. Force per unit length between parallel wires: F/l = (mu_0/(2 pi)) I1 I2 / r (defines the Ampere). Ex 1 (neutral point at r = 4 cm where B_0 = 4 x 10^-5 T): 10^-7 * (2I / 0.04) = 4 x 10^-5 gives I = 8 A. Ex 2 (2 A loop with 3/4 arc r=4 cm and 1/4 arc r=2 cm): superimposing arcs gives B_0 = 2.5 pi^2 x 10^-5 T."
+    },
+    {
+     "n": 3,
+     "title": "Torque on Current Loops, Galvanometer, and DC Motor",
+     "notes": "Torque on an N-turn rectangular coil of area A at angle theta to field B: M = N B I A cos(theta), maximum M = N B I A at theta = 0 deg (radial magnetic field maintains maximum torque across rotation). Moving-coil galvanometer balances magnetic torque against spring restoring torque: N B I A = C theta, so I = (C/(N B A)) theta and current sensitivity theta/I = N B A / C. Also covers DC motor operation. Worked example (levitating wire carrying 25 A, mass per unit length 0.02 x 10^-3 * 100 kg/m, 2 cm above lower wire): balance B I l = m g gives B = 8 x 10^-4 T; then 10^-7 * (2 I_1 / 0.02) = 8 x 10^-4 gives lower wire current I_1 = 80 A."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9403"
+  },
+  {
+   "id": "physics-current-electricity",
+   "subject": "Physics",
+   "number": 8,
+   "title": "Current Electricity",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Current, Drift Velocity, Resistance, and Resistor Networks",
+     "notes": "Current I = Q/t = v A n e; current density J = I/A = v n e. Al wire Ex (I=5 A, A=4 x 10^-6 m^2, n=6.08 x 10^28 m^-3): v = 5/(4 x 10^-6 * 6.08 x 10^28 * 1.6 x 10^-19) = 1.28 x 10^-4 m s^-1. Ohm's law: V = IR; resistance R = rho l / A; temperature variation R_theta = R_0(1 + alpha theta) and rho_theta = rho_0(1 + alpha theta). Tungsten Ex (R_20=7 Ohm, R_theta=14 Ohm, alpha=4.5 x 10^-3 deg C^-1): 2 = (1 + 0.0045 theta)/1.09 gives theta = 262 deg C. Superconductors drop to zero resistance below critical temperature. Potential divider: V_1 = (R_1/(R_1+R_2)) V (Ex: 20 V from 100 V over 1000 Ohm gives R_1=200 Ohm unloaded, 400 Ohm with 400 Ohm load). Series R = sum R_i; parallel 1/R = sum 1/R_i; grid Ex = 6 Ohm."
+    },
+    {
+     "n": 2,
+     "title": "Electrical Power, EMF, and Kirchhoff's Laws",
+     "notes": "Electrical energy W = Q V = V I t = I^2 R t = V^2 t / R; power P = V I = I^2 R = V^2 / R; 1 kWh = 3.6 x 10^6 J. Heater Ex (240 V, 400 W, A=0.05 mm^2, rho=1.2 x 10^-6 Ohm m): R = 240^2/400 = 144 Ohm, l = R A / rho = 6.0 m; 8 min 3x/day for 30 days = 43200 s = 4.8 kWh, costing Rs. 38.40 at Rs. 8/unit. Cell terminal PD: V = E - I r; series cells E = E1 + E2, r = r1 + r2; n identical parallel cells E = E1, r = r1/n. Maximum power transfer occurs when load R = r. Kirchhoff's laws: Junction rule sum I = 0 (charge conservation); Loop rule sum E = sum I R (energy conservation)."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9404"
+  },
+  {
+   "id": "physics-electronics",
+   "subject": "Physics",
+   "number": 9,
+   "title": "Electronics",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Semiconductors, p-n Junctions, and Diodes",
+     "notes": "Intrinsic Si/Ge have n_e = n_h = n_i and negative temperature coefficient. Doping with Group V donors makes n-type (majority electrons); Group III acceptors make p-type (majority holes). p-n junction barrier is approx 0.7 V (Si) or 0.3 V (Ge); forward bias narrows depletion layer, reverse bias leaves leakage current I_S. Model: V_F = V_K + I_F r_av; P_DMax = V_K I_FMax. Half-wave (50 Hz ripple) and bridge (100 Hz ripple) rectifiers with smoothing capacitor C above 500 mu F. Zener regulator Ex (16-20 V supply, V_Z=12 V, R_L=250 Ohm, R_S=68 Ohm): I_S min 58.8 mA, I_L = 48 mA, I_S max 117.6 mA (P_S=0.946 W), I_Z open = 117.6 mA (P_Z=1.41 W). Reference Zener 600 Ohm; LED resistor 700 Ohm; photodiode and solar cell (0.5-0.6 V)."
+    },
+    {
+     "n": 2,
+     "title": "Bipolar Junction Transistors, Biasing, Amplifiers, and JFET",
+     "notes": "BJTs (npn, pnp) obey I_E = I_C + I_B and gain beta = I_C / I_B. Active mode needs E-B forward-biased and B-C reverse-biased. CE output curves show cut-off (switch OFF: V_CE = V_CC), active (linear amplification, 180 deg phase shift, gain A_v = Delta V_o / Delta V_i), and saturation (switch ON: V_CE approx 0.2 V). Base-bias Ex (V_CC=6 V, beta=100, I_C=5 mA, V_CE=3 V, V_BE=0.7 V): R_C = (6-3)/5 mA = 600 Ohm, I_B = 50 mu A, R_B = 5.3 / 50 mu A = 106 kOhm. Voltage-divider Ex (V_CC=12 V, I_C=2 mA, V_CE=6 V, R_E=1.2 kOhm, R_2=18 kOhm): V_E=2.4 V, V_B=3.1 V, V_C=8.4 V, R_C=1.3 kOhm, R_B=51.7 kOhm. JFETs are voltage-controlled with reverse-biased gate (MOhm input resistance)."
+    },
+    {
+     "n": 3,
+     "title": "Integrated Circuits and Operational Amplifiers",
+     "notes": "ICs integrate components on silicon: SSI (below 100), MSI (100-1000), LSI (1000-10000), VLSI (above 10000); pins count counter-clockwise from pin 1 by the notch. Op-Amps (e.g., uA741) amplify differential input (V_+ - V_-) using dual +/- V_S supplies: V_o = A_o (V_+ - V_-). Key properties: huge open-loop gain A_o (approx 10^5, ideally infinite), high input resistance (10^6-10^12 Ohm, zero input current), low output resistance (100-200 Ohm). Saturation occurs at +/- V_S outside narrow linear band; Ex: +/-15 V with A_o=10^5 saturates at +/-150 mu V. Comparator: V_1 above V_2 gives +V_S (lighting red LED), V_1 below V_2 gives -V_S (green LED). Switch: reference V_p via divider switches output between +V_S and -V_S as V_i crosses V_p."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9405"
+  },
+  {
+   "id": "physics-mechanical-properties",
+   "subject": "Physics",
+   "number": 10,
+   "title": "Mechanical Properties of Matter",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Elasticity, Young's Modulus, and Strain Energy",
+     "notes": "Hooke's law: F = k e (k = A Y / l). Tensile stress = F/A (Pa); strain = e/l; Young's modulus Y = (F l)/(A e). Stress-strain curve marks proportional limit A, elastic limit E, yield point B, plastic region BC, breaking stress C, fracture D. Two-wire Searle setup cancels support/temperature drift; Y = l g / (A * gradient). Stored strain energy E = 0.5 F e. Clamped thermal force F = Y A alpha theta. Ex 1 (100 cm rod on wires A 1 mm^2 Y=2x10^11 and B 2 mm^2 Y=1.6x10^11): equal strain gives F_A/F_B = 5/8, weight at x = 61.5 cm. Ex 2 (1.5 m Cu + 1.5 m Fe, d=2 mm, total e=0.003 m): F = 471 N, strains 1.25x10^-3 and 0.75x10^-3. Ex 3 (iron rod e_0=0.4 mm, l=0.5 m): T_0 = 7.24x10^3 N, energy = 1.45 J."
+    },
+    {
+     "n": 2,
+     "title": "Viscosity, Poiseuille's Equation, and Stokes' Law",
+     "notes": "Viscosity is internal fluid friction in streamline (laminar) flow: F = eta A Delta v / d (eta in N s m^-2). Poiseuille's equation for steady incompressible flow in narrow horizontal tube: V/t = (pi a^4 / (8 eta)) (Delta p / l). Ex 1 (series tubes radii r, 2r and lengths l, 8l, total Delta p = 9000 N m^-2): equating flow gives (p1-p2) = 2(p2-p3), so Delta p_A = 6000 N m^-2. Stokes' law for sphere of radius a: F = 6 pi eta a v. Terminal velocity v = (2/9)(a^2/eta)(rho - sigma)g. Ex 2 (8 mm steel ball rho=7800 falling 0.2 m in 0.56 s in oil sigma=900): W=0.02 N, U=2.41x10^-3 N, F=W-U=0.01759 N gives eta = 0.65 N s m^-2. Lubricants use SAE viscosity grades."
+    },
+    {
+     "n": 3,
+     "title": "Surface Tension, Excess Pressure, and Capillarity",
+     "notes": "Cohesive (like) vs adhesive (unlike) forces create surface tension T = F/l (N m^-1) and free surface energy W = T Delta A. Contact angle theta below 90 deg wets (concave meniscus, capillary rise); theta above 90 deg does not (convex, depression). Excess pressure: liquid drop or submerged bubble Delta p = 2T/r; two-sided soap bubble 4T/r. Capillary rise: h rho g = 2 T cos(theta)/r. Microscope slide T = mg/(2(a+b)); Jaeger's method T = (g r / 2)(h rho - h1 rho1). Ex 1 (tube r=12 mm, wall 0.4 mm, h=3.67 cm): T = d h rho g / 2 = 7.34x10^-2 N m^-1. Ex 2 (0.1 mm hole): max oil Delta p = 600 Pa (above 400 Pa so no leak); water enters at 15 cm. Ex 3: capillary + bubble gives T = 3.6x10^-2 N m^-1, theta = 44 deg."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9406"
+  },
+  {
+   "id": "physics-matter-radiation",
+   "subject": "Physics",
+   "number": 11,
+   "title": "Matter and Radiation",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Blackbody Radiation, Photoelectric Effect, and Wave-Particle Duality",
+     "notes": "Wien's displacement law: lambda_m T = 2.898 x 10^-3 m K; Ex (Sun lambda_m = 475 nm): T = 6101.05 K. Stefan's law: P = e A sigma T^4 (sigma = 5.67 x 10^-8 W m^-2 K^-4), net P_net = e sigma A (T^4 - T_0^4); Ex (both sides of 15x12 cm plate at 873 K, e=0.25): P = 296 W. Planck photon E = hf; Ex (11 eV CO bond): f = 2.65 x 10^15 Hz. Photoelectric equation: K_max = e V_0 = hf - phi. De Broglie matter waves: lambda = h/p = h/(mv) = h/sqrt(2 m e V). Minimum X-ray wavelength: lambda_min = h c / (e V); Ex (30 kV): lambda_min = 4.1 x 10^-11 m. Note 2017 syllabus excludes distribution curve formulas and X-ray spectrum details."
+    },
+    {
+     "n": 2,
+     "title": "Radioactivity, Nuclear Energy, and Fundamental Particles",
+     "notes": "Decays: alpha (Z-2, A-4), beta- (Z+1, A, antineutrino), beta+ (Z-1, A, neutrino), gamma. Half-life T_1/2 = 0.693/lambda; activity A = lambda N; effective dose (Sv) = Q * absorbed dose (Gy). Mass-energy: E = m c^2 (1 u = 931.5 MeV; 1 eV = 1.6022 x 10^-19 J). Mass defect Delta m = [Z m_p + (A-Z)m_n] - m_nuc; binding energy B = Delta m c^2 (B/A peaks near A=50). Fission splits A above 200 nuclei; fusion joins light nuclei. Ex (1000 MW reactor, 80% duty, 5 yr, 200 MeV/fission, half U-235 used): 1544 kg consumed, 3088 kg initial. Quarks: u (+2e/3), d (-e/3); proton = uud, neutron = udd. Linear accelerator Ex (proton 1 keV + 3 keV, 1 mu s): tube lengths 43.8 cm and 87.5 cm."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/section.php?id=9407"
+  },
+  {
+   "id": "chemistry-atomic-structure",
+   "subject": "Chemistry",
+   "number": 1,
+   "title": "Atomic Structure",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Atomic Theory, Subatomic Particles, and Atomic Mass",
+     "notes": "Dalton proposed indivisible atoms; cathode rays showed electrons (charge -1, mass 9.10 x 10^-28 g, e/m = 1.76 x 10^8 C g^-1); Rutherford's gold foil experiment established a dense positive nucleus surrounded by mostly empty space. Protons (+1, 1.007276 u) and neutrons (0, 1.008665 u) form the nucleus. Atomic number Z = proton count; mass number A = protons + neutrons; isotopes share Z but differ in A. Unified mass unit 1 u = 1/12 mass of C-12 = 1.66054 x 10^-24 g (1 g = 6.02214 x 10^23 u). Ex 1.1 (Au-197, Z=79): 79 protons, 79 electrons, 197 - 79 = 118 neutrons. Ex 1.2 (C-12 98.93% at 12.00 u, C-13 1.07% at 13.00335 u): average = 0.9893*12.00 + 0.0107*13.00335 = 12.01 u."
+    },
+    {
+     "n": 2,
+     "title": "EM Radiation, Energy Quantization, and Quantum Numbers",
+     "notes": "Wave equations: c = nu lambda (c = 3.00 x 10^8 m s^-1), photon energy E = h nu (h = 6.626 x 10^-34 J s), de Broglie wavelength lambda = h/(mv). Ex 1.3 (Na yellow light, 589 nm): nu = 3.00 x 10^8 / (589 x 10^-9) = 5.09 x 10^14 Hz. Ex 1.4: photon E = 6.626 x 10^-34 * 5.09 x 10^14 = 3.37 x 10^-19 J; molar energy = 6.022 x 10^23 * 3.37 x 10^-19 = 2.03 x 10^5 J mol^-1. Covers Bohr model, hydrogen spectrum, and orbital shapes. Four quantum numbers: principal n (1,2,3...), azimuthal l (0 to n-1 for s,p,d,f), magnetic m_l (-l to +l), spin m_s (+/- 1/2). Shell n holds n^2 orbitals and max 2 n^2 electrons."
+    },
+    {
+     "n": 3,
+     "title": "Electron Configurations and s/p Block Periodic Trends",
+     "notes": "Electron filling obeys Aufbau principle (lowest energy first), Pauli exclusion principle (max 2 opposite-spin electrons per orbital; no two share all 4 quantum numbers), and Hund's rule (singly fill degenerate orbitals with parallel spins first). Half-filled d^5 and full d^10 subshells gain extra stability (Cr: [Ar] 3d^5 4s^1; Cu: [Ar] 3d^10 4s^1). Ex 1.5 (Si, Z=14): configuration 1s^2 2s^2 2p^6 3s^2 3p^2 ([Ne] 3s^2 3p^2) has 2 unpaired 3p electrons. Effective nuclear charge Z_eff increases across periods due to incomplete core shielding. Across a period: atomic radius shrinks, ionization energy generally rises (peaks at Be, N, Ne), and electronegativity rises. Down a group: radius rises and ionization energy falls. Cations are smaller than parent atoms; anions are larger."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=501"
+  },
+  {
+   "id": "chemistry-structure-bonding",
+   "subject": "Chemistry",
+   "number": 2,
+   "title": "Structure and Bonding",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Covalent, Dative Bonds, and Lewis Structures",
+     "notes": "Period-2 atoms (C, N, O, F) obey the octet rule; Period-3+ atoms expand octets (PCl5, SF6), while BeCl2, BF3, and odd-electron NO/NO2 are exceptions. Lewis steps: pick least electronegative central atom, count valence electrons (adjust for charge), draw single bonds, complete terminal octets, place leftovers on center, and form multiple bonds if needed. Formal charge FC = valence electrons - (bonds + unshared electrons). Dative bonds donate both shared electrons (NH3 to BF3). Ex 2.1 (CO, 10 e-): triple bond gives C and O full octets with FC(C) = 4-(3+2) = -1, FC(O) = 6-(3+2) = +1. Ex 2.2 (ClO2, 19 e-): O=Cl=O with one unpaired electron and expanded octet on Cl minimizes formal charges."
+    },
+    {
+     "n": 2,
+     "title": "VSEPR, Hybridization, Resonance, and Polarity",
+     "notes": "VSEPR repulsion order: lone-lone exceeds lone-bond exceeds bond-bond. Repulsion units give geometries: 2 linear (180 deg), 3 trigonal planar (120 deg), 4 tetrahedral (109.5 deg), 5 trigonal bipyramidal (90/120 deg), 6 octahedral (90 deg). Hybridization mixes s and p orbitals: sp^3 (25% s, 109.5 deg), sp^2 (33.3% s, 120 deg), sp (50% s, 180 deg); head-on overlap forms sigma bonds, sideways p overlap forms pi bonds. Ex 2.3: SO3 (24 e-, 3 double bonds, 0 LP on S) is trigonal planar (120 deg); CH2Cl2 (20 e-, 4 single bonds, 0 LP on C) is tetrahedral (109.5 deg). Resonance hybrids favor complete octets and minimal formal charges. Dipole moment mu = delta * r (1 D = 3.34 x 10^-30 C m). Electronegativity rises with %s character, positive charge, and higher oxidation state."
+    },
+    {
+     "n": 3,
+     "title": "Ionic, Metallic, and Secondary Intermolecular Interactions",
+     "notes": "Ionic bonds bind crystal lattices by electrostatic attraction. By Fajans' rules, small highly charged cations (high polarizing power) and large highly charged anions (high polarizability) increase electron-cloud distortion and covalent character. Metallic bonding models metal cations in a sea of delocalized valence electrons; strength increases with more valence electrons per atom, smaller ionic radius, and higher ionization tendency. Secondary interactions from strongest to weakest: ion-dipole (hydrated Na+/Cl-), hydrogen bonding (H on N/O/F attracted to lone pair on N/O/F, making ice less dense than liquid water at 0 deg C), dipole-dipole, ion-induced dipole (I3^-), dipole-induced dipole, and London dispersion forces (present in all species, growing with molar mass and surface area)."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=501"
+  },
+  {
+   "id": "chemistry-chemical-calculations",
+   "subject": "Chemistry",
+   "number": 3,
+   "title": "Chemical Calculations",
+   "lessons": [
+    {
+     "n": 1,
+     "title": "Oxidation Numbers and Bond Electron Assignment",
+     "notes": "Oxidation number is the hypothetical charge if all bonds were ionic. Core rules: free elements = 0; monatomic ion = its charge; F = -1; O = -2 (except +2 in OF2, -1 in peroxides, -1 and 0 in superoxides); H = +1 (except -1 in metal hydrides). Sum equals 0 in neutral molecules and equals ion charge in polyatomic ions. For covalent structures, assign +1 to the less electronegative atom and -1 to the more electronegative atom per shared pair (0 if identical). Examples: PH3 gives 3(+1)+P=0 so P=-3; H3PO4 gives 3(+1)+P+4(-2)=0 so P=+5 (confirmed via one P=O +2 and three P-O +1 bonds); SO4^2- gives S=+6; CaO gives Ca=+2; CH4 gives C=-4; CH3Cl gives C=-2."
+    },
+    {
+     "n": 2,
+     "title": "IUPAC Inorganic Nomenclature",
+     "notes": "Monatomic ionic compounds name cation then anion ending in -ide (NaCl sodium chloride, MgO magnesium oxide). Variable-charge cations use Roman numerals in brackets per IUPAC rules: FeS iron(II) sulfide, Fe2S3 iron(III) sulfide, CuCl copper(I) chloride, CuCl2 copper(II) chloride. Simple covalent compounds place the less electronegative element first and use prefixes 1=mono to 8=octa (omit mono on first element; drop trailing a/o before oxide: CO carbon monoxide, N2O4 dinitrogen tetroxide). Polyatomic ions end in -ium, -ide, -ite, or -ate (K2Cr2O7 potassium dichromate, NaHCO3 sodium hydrogen carbonate). Binary acids use hydro-...-ic acid (HCl hydrochloric). Oxoacids map -ate to -ic and -ite to -ous with hypo-/per- prefixes: HClO hypochlorous, HClO2 chlorous, HClO3 chloric, HClO4 perchloric."
+    }
+   ],
+   "gates": [],
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=501"
+  }
+ ]
+}
